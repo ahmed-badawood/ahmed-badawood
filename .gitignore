@@ -1,0 +1,4 @@
+# Whitelist mode: ignore everything except the profile README (and this file, so clones keep the rules)
+*
+!README.md
+!.gitignore
